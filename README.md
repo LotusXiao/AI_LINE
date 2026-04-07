@@ -1,3 +1,4 @@
+[![Board Status](https://dev.azure.com/Knight1999/107e44ea-e577-46fe-9994-74403918d72f/6bce21f7-eae5-49d5-997e-acb1b035163e/_apis/work/boardbadge/b017e38a-585d-465b-b3b2-039bb0172ed3)](https://dev.azure.com/Knight1999/107e44ea-e577-46fe-9994-74403918d72f/_boards/board/t/6bce21f7-eae5-49d5-997e-acb1b035163e/Microsoft.RequirementCategory)
 # AI_LINE
 
 * 《sql必知必会》
